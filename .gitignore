@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#AI Project
+.env
+.python-version
+pyproject.toml
+uv.lock
+src/
