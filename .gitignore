@@ -228,4 +228,4 @@ __marimo__/
 pyproject.toml
 uv.lock
 src/
-rag_chunking/chroma_production_db/
+**/chroma_production_db/
