@@ -2,3 +2,9 @@ langchain
 langchain-google-genai
 python-dotenv
 langchain_community
+google-genai
+chromadb
+datasets
+tiktoken 
+rank-bm25 
+numpy
